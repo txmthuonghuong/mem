@@ -54,7 +54,7 @@ nav a:hover, .site-footer a:hover { color: var(--wine); text-decoration: underli
 .eyebrow { display: none; }
 .hero .eyebrow { display: block; font-size: 1rem; color: var(--wine); margin-bottom: .8rem; }
 h1, h2, h3 { min-width: 0; overflow-wrap: break-word; word-break: keep-all; }
-h1 { font: 400 clamp(3.4rem, 7.4vw, 7rem)/.92 var(--display); letter-spacing: -.075em; }
+h1 { font: 400 clamp(3.4rem, 7.4vw, 7rem)/1.04 var(--display); letter-spacing: -.075em; }
 .hero-quote { margin-top: 1.5rem; font: 400 clamp(1.4rem, 2.15vw, 1.9rem)/1.5 var(--display); }
 .hero-english { margin-top: .65rem; color: var(--wine); font-size: .95rem; font-style: italic; }
 .intro { max-width: 31rem; margin-top: 1rem; color: var(--muted); }
